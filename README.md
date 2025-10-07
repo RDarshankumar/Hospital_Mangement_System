@@ -65,8 +65,8 @@ Server runs at ➜ http://localhost:5000
 POST /api/auth/register
 
 {
-  "name": "Ali Khan",
-  "email": "ali@example.com",
+  "name": "Darshan",
+  "email": "darshan@example.com",
   "password": "123456",
   "role": "patient"
 }
@@ -76,7 +76,7 @@ POST /api/auth/register
 POST /api/auth/login
 
 {
-  "email": "ali@example.com",
+  "email": "darshan@example.com",
   "password": "123456"
 }
 
