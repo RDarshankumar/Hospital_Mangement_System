@@ -25,7 +25,7 @@ cd hms-backend
 npm install
 
 3️⃣ Create .env file
-PORT=5000
+PORT=3000
 MONGO_URI=mongodb://localhost:27017/hospitalDB
 JWT_SECRET=supersecret
 
@@ -33,7 +33,7 @@ JWT_SECRET=supersecret
 npm run dev
 
 
-Server runs at ➜ http://localhost:5000
+Server runs at ➜ http://localhost:3000
 
 🏗️ Folder Structure
 ├── controllers/
