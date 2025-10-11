@@ -7,7 +7,13 @@ exports.getDepartments = async (req, res) => {
 
 exports.createDepartment = async (req, res) => {
   try {
-    const dept = new Department(req.body);
+    const { name, code, description } = req.body;
+    const dept = new Department({
+      name,
+      code,
+      description,
+      createdBy: req.user._id
+    });
     await dept.save();
     res.status(201).json(dept);
   } catch (err) {
